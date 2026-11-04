@@ -1,12 +1,23 @@
-body { background-image: url(background2.png.png);
+body { background-color: pink;
     font-family: Arial, Helvetica, sans-serif;
-
+    background-image: url(backgroundfleurs.png) ;
+    
 }
 
 
+section{
+    display: flex;
+    align-items: flex-start;
+    gap: 15%;
+}
+.violet{
+    width: 40%;
+    margin: 2%;
 
+}
 .pink{
-    background-color: pink;
+    width: 60%;
+    margin: none;
 }
 
 nav ul{
@@ -14,8 +25,23 @@ nav ul{
   display: flex;
   justify-content: space-around;
 }
+
 a{
     text-decoration: none;
+}
+
+@font-face{
+    font-family:"SoInLove";
+    src: url(SoInLove.ttf);
+}
+
+h1{
+    font-family:"SoInLove";
+    text-align: none;
+}
+
+.OR{
+    text-align: center;
 }
 
 
