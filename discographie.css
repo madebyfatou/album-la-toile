@@ -1,22 +1,32 @@
-body{
-font-family: Arial, Helvetica, sans-serif;
-background-image: url(backgroundfleurs.png) ;
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-nav ul{
+body{
+font-family: Arial, Helvetica, sans-serif;
+background-color: pink ;
+color: black;
+}
+
+a{
+    color: black;
+}
+
+#header ul{
   list-style-type: none;
   display: flex;
-  justify-content: space-around;
+  justify-content: flex-end;
+  gap: 3%;
   text-decoration: none;
+  padding: 0% 3%;
 }
+
 a{
     text-decoration: none;
 }
 
-header{
-    background-color: rgb(187, 120, 131);
-    background-size: 100%;
-}
 
 
 nav ul{
@@ -39,7 +49,16 @@ section img{
     width: 230px;
     height: 230px;
     object-fit: cover;
+    border-radius: 5%;
+    border: 2px solid black;
+    transition: all 0.3s ease-in-out;
 }
+
+.zoom img:hover{
+    scale: 1.1;
+}
+
+
 
 @font-face{
     font-family: "heaven";
@@ -50,12 +69,28 @@ div{
     text-align: center;
 }
 
+
+#OR{
+    display: flex;
+    justify-content: flex-end;
+    width: 10%;
+    height: 10%;
+}
+
 main h1{
 text-align: center;
+margin-top: 0%;
 }
 
 main h2{
 text-align: center;
+}
+
+#footer ul{
+  list-style-type: none;
+  display: flex;
+  justify-content: space-around;
+  text-decoration: none;
 }
 
 
